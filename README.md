@@ -10,4 +10,5 @@ Juego 3 vs 3 de captura y robo de núcleos. En este repositorio solo están las 
 
 ## Para jugar
 
-El juego se conecta a un servidor que corre en una PC. El celular tiene que estar en la **misma red Wi-Fi** que esa PC, y en el campo **Servidor** del menú va la IP de la PC con el puerto (por ejemplo `192.168.1.50:2567`).
+- **ENTRENAMIENTO (vs bots · sin conexión)**: funciona en cualquier lado, sin internet ni servidor. Ideal para probar los bots.
+- **JUGAR** (con otras personas): el juego se conecta a un servidor que corre en una PC. El celular tiene que estar en la **misma red Wi-Fi** que esa PC, y en el campo **Servidor** del menú va la IP de la PC con el puerto (por ejemplo `192.168.1.50:2567`).
